@@ -35,7 +35,7 @@ int main (int argc, char** argv) {
 
   printf ("(assert (= #x%04x (bvadd", magic);
   for (int j = 0; j < size; j++)
-    printf (" m_%i_%i", size - j - 1, j);
+    printf (" m_%i_%i", j, j);
   printf (")))\n");
 
   printf ("(assert (distinct");
